@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقوى - الموقع الإسلامي</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="logo.png" alt="Logo" class="logo" style="width:70px; height:auto; display:block; margin: 0 auto;">
+                <p>الموقع الإسلامي</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#prayer">أوقات الصلاة</a></li>
+                <li><a href="#quran">القرآن الكريم</a></li>
+                <li><a href="#hadith">الأحاديث</a></li>
+                <li><a href="#dua">الأدعية</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>بسم الله الرحمن الرحيم</h2>
+            <p class="hero-verse">"وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا"</p>
+            <p class="hero-translation">لا إله إلا الله</p>
+            <button class="cta-button">ابدأ رحلتك الروحية</button>
+        </div>
+    </section>
+
+    <!-- Prayer Times Section -->
+    <section id="prayer" class="prayer-section">
+        <div class="container">
+            <h2>أوقات الصلاة</h2>
+            <button id="refresh-prayer-times" class="refresh-button">🔄 تحديث الأوقات</button>
+            <div class="prayer-times">
+                <div class="prayer-card">
+                    <h3>الفجر</h3>
+                    <div class="time" id="fajr">--:--</div>
+                </div>
+                <div class="prayer-card">
+                    <h3>الظهر</h3>
+                    <div class="time" id="dhuhr">--:--</div>
+                </div>
+                <div class="prayer-card">
+                    <h3>العصر</h3>
+                    <div class="time" id="asr">--:--</div>
+                </div>
+                <div class="prayer-card">
+                    <h3>المغرب</h3>
+                    <div class="time" id="maghrib">--:--</div>
+                </div>
+                <div class="prayer-card">
+                    <h3>العشاء</h3>
+                    <div class="time" id="isha">--:--</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quran Section -->
+    <section id="quran" class="quran-section">
+        <div class="container">
+            <h2>آية اليوم</h2>
+            <button id="refresh-verse" class="refresh-verse-button">🔄 آية جديدة</button>
+            <div class="verse-card">
+                <div class="verse-text">
+                    <p>"وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ"</p>
+                </div>
+                <div class="verse-reference">
+                    <p>سورة الطلاق - الآية 2-3</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hadith Section -->
+    <section id="hadith" class="hadith-section">
+        <div class="container">
+            <h2>حديث اليوم</h2>
+            <button id="refresh-hadith" class="refresh-hadith-button">🔄 حديث جديد</button>
+            <div class="hadith-card">
+                <div class="hadith-text">
+                    <p>"من قال لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، في يوم مائة مرة، كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزا من الشيطان يومه ذلك حتى يمسي"</p>
+                </div>
+                <div class="hadith-reference">
+                    <p>رواه البخاري ومسلم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dua Section -->
+    <section id="dua" class="dua-section">
+        <div class="container">
+            <h2>أدعية مختارة</h2>
+            <div class="dua-grid">
+                <div class="dua-card">
+                    <h3>دعاء الصباح</h3>
+                    <p>"اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت، وإليك النشور"</p>
+                </div>
+                <div class="dua-card">
+                    <h3>دعاء المساء</h3>
+                    <p>"اللهم بك أمسينا، وبك أصبحنا، وبك نحيا، وبك نموت، وإليك المصير"</p>
+                </div>
+                <div class="dua-card">
+                    <h3>دعاء الرزق</h3>
+                    <p>"اللهم ارزقني رزقا حلالا طيبا، وبارك لي فيه، واجعله كافيا لي ولعيالي"</p>
+                </div>
+                <div class="dua-card">
+                    <h3>دعاء الهداية</h3>
+                    <p>"اللهم اهدني وسددني، اللهم إني أسألك الهدى والسداد"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 تقوى - الموقع الإسلامي. جميع الحقوق محفوظة.</p>
+            <p><strong>أشهد أن لا إله إلا الله وأشهد أن محمداً رسول الله</strong></p>
+            <p>✦ تم التطوير بواسطة <strong>Belgacem</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

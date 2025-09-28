@@ -1,0 +1,641 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', 'Amiri', Arial, sans-serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* Header Styles */
+.header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-brand h1 {
+    color: #2c3e50;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.nav-brand p {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    color: #3498db;
+}
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #3498db;
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    padding: 120px 2rem 80px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-family: 'Amiri', serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-verse {
+    font-size: 1.8rem;
+    margin: 2rem 0;
+    font-family: 'Amiri', serif;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-translation {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-button {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.cta-button:hover {
+    background: white;
+    color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Prayer Times Section */
+.prayer-section {
+    background: white;
+    padding: 80px 0;
+}
+
+.prayer-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+    font-family: 'Amiri', serif;
+}
+
+.prayer-times {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.prayer-card {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.prayer-card:hover {
+    transform: translateY(-5px);
+}
+
+.prayer-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-family: 'Amiri', serif;
+}
+
+.time {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Quran Section */
+.quran-section {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    padding: 80px 0;
+    color: white;
+}
+
+.quran-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    font-family: 'Amiri', serif;
+}
+
+.verse-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.verse-text p {
+    font-size: 1.8rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-family: 'Amiri', serif;
+    font-weight: 700;
+}
+
+.verse-reference p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Hadith Section */
+.hadith-section {
+    background: white;
+    padding: 80px 0;
+}
+
+.hadith-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+    font-family: 'Amiri', serif;
+}
+
+.hadith-card {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(39, 174, 96, 0.3);
+}
+
+.hadith-text p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-family: 'Amiri', serif;
+}
+
+.hadith-reference p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Dua Section */
+.dua-section {
+    background: linear-gradient(135deg, #8e44ad, #9b59b6);
+    padding: 80px 0;
+    color: white;
+}
+
+.dua-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    font-family: 'Amiri', serif;
+}
+
+.dua-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.dua-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.dua-card:hover {
+    transform: translateY(-5px);
+}
+
+.dua-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-family: 'Amiri', serif;
+}
+
+.dua-card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    font-family: 'Amiri', serif;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer p {
+    margin-bottom: 0.5rem;
+}
+
+/* Accessibility improvements */
+.keyboard-navigation *:focus {
+    outline: 2px solid #3498db !important;
+    outline-offset: 2px;
+}
+
+/* Performance optimizations */
+* {
+    will-change: auto;
+}
+
+.prayer-card, .dua-card {
+    will-change: transform;
+}
+
+/* Smooth scrolling for better UX */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Improved focus states */
+.nav-menu a:focus,
+.cta-button:focus {
+    outline: 2px solid #3498db;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Better button interactions */
+.cta-button:active {
+    transform: translateY(1px);
+}
+
+/* Improved card hover effects */
+.prayer-card:hover,
+.dua-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Better text selection */
+::selection {
+    background: #3498db;
+    color: white;
+}
+
+::-moz-selection {
+    background: #3498db;
+    color: white;
+}
+
+/* Improved loading states */
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Better error states */
+.error {
+    border: 2px solid #e74c3c;
+    background: rgba(231, 76, 60, 0.1);
+}
+
+/* Improved mobile experience */
+@media (max-width: 480px) {
+    .hero-content h2 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+    
+    .hero-verse {
+        font-size: 1.2rem;
+        line-height: 1.4;
+    }
+    
+    .prayer-card, .dua-card {
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .verse-card, .hadith-card {
+        padding: 2rem;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Better print styles */
+@media print {
+    .header, .footer {
+        display: none;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .hero, .quran-section, .dua-section {
+        background: white !important;
+        color: black !important;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .header {
+        background: rgba(44, 62, 80, 0.95);
+        color: white;
+    }
+    
+    .nav-menu a {
+        color: white;
+    }
+    
+    .nav-menu a:hover {
+        color: #3498db;
+    }
+}
+
+/* Better accessibility for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Better high contrast support */
+@media (prefers-contrast: high) {
+    .prayer-card, .dua-card {
+        border: 2px solid #000;
+    }
+    
+    .nav-menu a {
+        border-bottom: 2px solid transparent;
+    }
+    
+    .nav-menu a:hover {
+        border-bottom-color: #3498db;
+    }
+}
+
+/* Current prayer indicator */
+.current-prayer {
+    background: linear-gradient(135deg, #e74c3c, #c0392b) !important;
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(231, 76, 60, 0.4) !important;
+    border: 3px solid #fff;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 15px 35px rgba(231, 76, 60, 0.4);
+    }
+    50% {
+        box-shadow: 0 15px 35px rgba(231, 76, 60, 0.8);
+    }
+    100% {
+        box-shadow: 0 15px 35px rgba(231, 76, 60, 0.4);
+    }
+}
+
+/* Prayer time loading state */
+.prayer-card.loading {
+    opacity: 0.7;
+    background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+}
+
+.prayer-card.loading .time {
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+/* Refresh button */
+.refresh-button {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Refresh verse button */
+.refresh-verse-button {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Refresh hadith button */
+.refresh-hadith-button {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Cairo', sans-serif;
+}
+
+.refresh-button:hover {
+    background: linear-gradient(135deg, #2980b9, #1f618d);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.refresh-verse-button:hover {
+    background: linear-gradient(135deg, #e67e22, #d35400);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(243, 156, 18, 0.4);
+}
+
+.refresh-hadith-button:hover {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.4);
+}
+
+.refresh-button:active {
+    transform: translateY(0);
+}
+
+.refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-menu {
+        gap: 1rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-verse {
+        font-size: 1.4rem;
+    }
+    
+    .prayer-times {
+        grid-template-columns: 1fr;
+    }
+    
+    .dua-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .verse-text p {
+        font-size: 1.4rem;
+    }
+    
+    .hadith-text p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .hero {
+        padding: 100px 1rem 60px;
+    }
+    
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-verse {
+        font-size: 1.2rem;
+    }
+    
+    .prayer-card, .dua-card {
+        padding: 1.5rem;
+    }
+    
+    .verse-card, .hadith-card {
+        padding: 2rem;
+    }
+}
